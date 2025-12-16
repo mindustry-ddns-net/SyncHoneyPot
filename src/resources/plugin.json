@@ -1,0 +1,7 @@
+{
+  "name": "Sync Honey Pot",
+  "author": "MDN",
+  "main": "net.ddns.mindustry.syncHoneyPot.Main",
+  "description": "A honeypot for bots trying to spam the sync command.",
+  "version": "0.1.0"
+}
